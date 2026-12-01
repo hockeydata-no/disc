@@ -1,5 +1,5 @@
 discord.py==2.7.1
 requests==2.34.2
 python-dotenv==1.2.4
-cachetools==7.2.7
+cachetools==8.0.3
 pillow==13.0.0
